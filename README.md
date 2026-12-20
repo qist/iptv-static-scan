@@ -247,4 +247,4 @@ CIDR 文件（如 `cidr.txt`）可以包含：
 
 ## 许可证
 
-本项目采用 MIT 许可证 - 查看 [LICENSE](LICENSE) 文件了解详情。
+本项目采用 MITNC-1.0（MIT + NO CLAUDE）许可证，详见 [LICENSE](LICENSE)。
